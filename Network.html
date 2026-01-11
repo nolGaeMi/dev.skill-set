@@ -1,0 +1,59 @@
+**************
+*OSI 7 Layers*
+**************
+7 응용계층 --> 사용자가 직접 쓰는 네트워크 서비스/프로토콜
+ - HTTP/HTTPS(웹), SMTP(메일 전송), IMAP/POP3(메일 수신), DNS(이름 해석)
+
+6 표현계층 --> 데이터 형식/표현 방식 맞추기
+ - 데이터 일치: 인코딩/형식 변환(UTF-8, JSON), 압축(JPEG, gzip), 암호화/복호화(TLS/SSL)
+
+5 세션계층 --> 통신 세션(대화 흐름) 관리: 생성/유지/종료, 동기화(체크포인트)
+ - 로그인 세션, RPC 세션 개념(구현에 따라 다른 계층과 섞여 설명되기도 함)
+
+4 전송계층 --> 종단 간(End-to-End) 전달: 포트, 분할/재조립, 신뢰성/순서
+ - TCP: 연결형, 신뢰성(재전송/순서 보장/흐름·혼잡 제어)
+ - UDP: 비연결형, 신뢰성 없음(필요하면 응용에서 보완), 실시간 스트리밍에 자주 사용
+
+3 네트워크계층 --> 목적지까지 "어디로" 보낼지 결정: IP 주소, 라우팅
+ - IP, 라우터, ICMP(핑)
+
+2 데이터링크 계층 --> 같은 링크/같은 LAN에서 프레임 전달: MAC 주소, 스위칭
+ - Ethernet, MAC, Switch, ARP(IP→MAC)
+
+1 물리계층 --> 비트를 전기/광 신호로 전달: 케이블/커넥터/신호
+ - UTP 케이블, 광케이블, 허브, 리피터, 포트(물리 인터페이스)
+
+**************
+*OSI 7 Layers*
+**************
+
+7 Application Layer → Network services/protocols directly used by users
+ - HTTP/HTTPS (web), SMTP (mail sending), IMAP/POP3 (mail receiving), DNS (name resolution)
+
+6 Presentation Layer → Aligning data formats / representations
+ - Data representation: encoding/format conversion (UTF-8, JSON),
+   compression (JPEG, gzip), encryption/decryption (TLS/SSL)
+
+5 Session Layer → Managing communication sessions (conversation flow):
+   creation, maintenance, termination, synchronization (checkpoints)
+ - Login sessions, RPC session concepts
+   (sometimes explained together with other layers depending on implementation)
+
+4 Transport Layer → End-to-End delivery:
+   ports, segmentation/reassembly, reliability and ordering
+ - TCP: connection-oriented, reliable
+   (retransmission, ordered delivery, flow & congestion control)
+ - UDP: connectionless, no reliability
+   (can be handled at the application level if needed; often used for real-time streaming)
+
+3 Network Layer → Deciding where to send data to reach the destination:
+   IP addressing and routing
+ - IP, routers, ICMP (ping)
+
+2 Data Link Layer → Frame delivery within the same link / same LAN:
+   MAC addressing and switching
+ - Ethernet, MAC, Switch, ARP (IP → MAC)
+
+1 Physical Layer → Transmitting bits as electrical/optical signals:
+   cables, connectors, signals
+ - UTP cables, fiber-optic cables, hubs, repeaters, ports (physical interfaces)
